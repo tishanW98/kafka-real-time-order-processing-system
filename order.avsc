@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "org.ecommerce.transactions",
+  "doc": "Schema definition for order transaction messages",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Unique order identifier"
+    },
+    {
+      "name": "product",
+      "type": "string",
+      "doc": "Product name or description"
+    },
+    {
+      "name": "price",
+      "type": "float",
+      "doc": "Transaction price amount"
+    }
+  ]
+}
