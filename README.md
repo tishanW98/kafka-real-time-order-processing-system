@@ -69,8 +69,8 @@ A real-time order processing system built with **Apache Kafka** and **Avro seria
 ### Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd <project-directory>
+git clone https://github.com/tishanW98/kafka-real-time-order-processing-system
+cd kafka-real-time-order-processing-system
 ```
 
 ### Start Kafka Infrastructure
@@ -119,9 +119,9 @@ python producer.py
 ```
 --- Starting Order Publication ---
 Delivered to orders [partition 0] @ offset 0
-Order 2001: SUCCESS
+Order 1001: SUCCESS
 Delivered to orders [partition 0] @ offset 1
-Order 2002: SUCCESS
+Order 1002: SUCCESS
 ...
 --- Publisher Closed ---
 ```
